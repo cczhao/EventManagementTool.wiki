@@ -10,6 +10,7 @@ https://micepadapp.com/tw/conference-app
 http://free-rsvp.com/Home
 https://www.eventbrite.com/l/online-rsvp/
 https://www.e-invite.eu/cn/?
+https://mobilize.io/
 
 Requirement for this Tool?
 Need a location wiki (solve the knowledge poor issue)
